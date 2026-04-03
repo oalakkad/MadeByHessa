@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MadeByHessa — Handcrafted Wool Knitting</title>
+  <meta name="description" content="Handcrafted wool knitting products by Hessa. Blankets, scarves, sweaters, baby sets & home decor — made with love." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- ══════════════ LOADING SCREEN ══════════════ -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__yarn"></div>
+      <span class="loader__text">MadeByHessa</span>
+    </div>
+  </div>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+
+      <a href="#home" class="navbar__logo">
+        <span class="navbar__logo-icon">🧶</span>
+        <span class="navbar__logo-text">MadeByHessa</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu">
+        <a href="#home" class="navbar__link" data-nav="home">Home</a>
+        <a href="#products" class="navbar__link" data-nav="products">Shop</a>
+        <a href="#about" class="navbar__link" data-nav="about">About</a>
+        <a href="#contact" class="navbar__link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="navbar__cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2 3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="navbar__cart-count" id="cartCount">0</span>
+        </button>
+        <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__bg-pattern"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal-up">Handcrafted with Love ✦</p>
+      <h1 class="hero__title reveal-up delay-1">
+        Warm Knits,<br/>
+        <em>Woven with Soul</em>
+      </h1>
+      <p class="hero__subtitle reveal-up delay-2">
+        Each piece is hand-knitted by Hessa using premium wool —<br/>
+        designed to bring warmth, comfort & beauty into your home.
+      </p>
+      <div class="hero__cta reveal-up delay-3">
+        <a href="#products" class="btn btn--primary">Shop the Collection</a>
+        <a href="#about" class="btn btn--ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__floating-card card-1 reveal-right delay-2">
+        <span>🧶</span>
+        <div>
+          <strong>100% Pure Wool</strong>
+          <small>Premium quality fibers</small>
+        </div>
+      </div>
+      <div class="hero__floating-card card-2 reveal-right delay-3">
+        <span>✋</span>
+        <div>
+          <strong>Hand Knitted</strong>
+          <small>Every stitch with care</small>
+        </div>
+      </div>
+      <div class="hero__blob"></div>
+      <div class="hero__yarn-art">
+        <div class="yarn-circle c1"></div>
+        <div class="yarn-circle c2"></div>
+        <div class="yarn-circle c3"></div>
+        <div class="yarn-line l1"></div>
+        <div class="yarn-line l2"></div>
+        <div class="yarn-dots"></div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════ STATS ══════════════ -->
+  <section class="stats">
+    <div class="stats__container">
+      <div class="stats__item reveal-up">
+        <strong class="stats__number" data-target="500">0</strong>
+        <span class="stats__plus">+</span>
+        <p>Happy Customers</p>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item reveal-up delay-1">
+        <strong class="stats__number" data-target="8">0</strong>
+        <span class="stats__plus">+</span>
+        <p>Yarn Collections</p>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item reveal-up delay-2">
+        <strong class="stats__number" data-target="100">0</strong>
+        <span class="stats__percent">%</span>
+        <p>Pure Wool</p>
+      </div>
+      <div class="stats__divider"></div>
+      <div class="stats__item reveal-up delay-3">
+        <strong class="stats__number" data-target="5">0</strong>
+        <span class="stats__plus">★</span>
+        <p>Average Rating</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PRODUCTS ══════════════ -->
+  <section class="products" id="products">
+    <div class="products__container">
+
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Our Creations</p>
+        <h2 class="section-title">Shop the Collection</h2>
+        <p class="section-desc">Every item is made to order with the finest wools — slow fashion at its most beautiful.</p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="products__filters reveal-up delay-1" id="categoryFilters">
+        <!-- populated by JS -->
+      </div>
+
+      <!-- Sort -->
+      <div class="products__sort reveal-up delay-1">
+        <select id="sortSelect" class="products__sort-select">
+          <option value="">Sort by</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="products__grid" id="productsGrid">
+        <!-- populated by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section class="about" id="about">
+    <div class="about__container">
+      <div class="about__visual reveal-left">
+        <div class="about__image-frame">
+          <div class="about__image-art">
+            <div class="about__wool-ball b1"></div>
+            <div class="about__wool-ball b2"></div>
+            <div class="about__wool-ball b3"></div>
+            <div class="about__needles"></div>
+            <div class="about__stitch-lines"></div>
+          </div>
+        </div>
+        <div class="about__badge reveal-up delay-3">
+          <span>🧶</span>
+          <div>
+            <strong>Hessa</strong>
+            <small>Founder & Knitter</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__content reveal-right">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Knitted with Passion,<br/><em>Delivered with Love</em></h2>
+        <p class="about__text">
+          What started as a childhood hobby sitting beside my grandmother became a lifelong love affair with wool and needles. Every loop, every knot carries a story — of patience, warmth, and the belief that handmade is always better.
+        </p>
+        <p class="about__text">
+          At <strong>MadeByHessa</strong>, I pour my heart into every piece. Using only premium-grade wool, I craft items that are not just products, but experiences — things meant to be passed down, cherished, and loved.
+        </p>
+        <div class="about__values">
+          <div class="about__value">
+            <span class="about__value-icon">🌿</span>
+            <div>
+              <strong>Natural Materials</strong>
+              <small>Only premium, sustainable wool</small>
+            </div>
+          </div>
+          <div class="about__value">
+            <span class="about__value-icon">✋</span>
+            <div>
+              <strong>Truly Handmade</strong>
+              <small>Each stitch crafted by hand</small>
+            </div>
+          </div>
+          <div class="about__value">
+            <span class="about__value-icon">💌</span>
+            <div>
+              <strong>Made to Order</strong>
+              <small>Custom colors available</small>
+            </div>
+          </div>
+        </div>
+        <a href="#products" class="btn btn--primary">Explore My Work</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ NEWSLETTER ══════════════ -->
+  <section class="newsletter">
+    <div class="newsletter__container reveal-up">
+      <div class="newsletter__content">
+        <p class="newsletter__eyebrow">Stay in the Loop 🧶</p>
+        <h2 class="newsletter__title">Join the MadeByHessa Family</h2>
+        <p class="newsletter__desc">Get first access to new collections, behind-the-scenes stories, and exclusive offers.</p>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" class="newsletter__input" placeholder="your@email.com" required />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+        <p class="newsletter__note" id="newsletterMsg"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact__container">
+
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2 class="section-title">Say Hello 👋</h2>
+        <p class="section-desc">Questions about custom orders, colors, or sizes? I'd love to hear from you.</p>
+      </div>
+
+      <div class="contact__layout">
+        <div class="contact__info reveal-left">
+          <div class="contact__info-item">
+            <span>📍</span>
+            <div>
+              <strong>Location</strong>
+              <small>Handcrafted in Kuwait</small>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <span>📦</span>
+            <div>
+              <strong>Shipping</strong>
+              <small>Worldwide delivery available</small>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <span>⏱️</span>
+            <div>
+              <strong>Processing Time</strong>
+              <small>3–7 business days per order</small>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <span>💬</span>
+            <div>
+              <strong>Custom Orders</strong>
+              <small>Always welcome — just ask!</small>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact__form reveal-right" id="contactForm">
+          <div class="form__group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" placeholder="Jane Doe" required />
+          </div>
+          <div class="form__group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" placeholder="jane@example.com" required />
+          </div>
+          <div class="form__group">
+            <label for="contactMsg">Message</label>
+            <textarea id="contactMsg" rows="5" placeholder="Tell me about your dream knit..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form__response" id="contactResponse"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <a href="#home" class="navbar__logo">
+          <span>🧶</span>
+          <span>MadeByHessa</span>
+        </a>
+        <p>Handcrafted wool knitting — made with patience, love, and the finest yarn.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram" class="footer__social">📸</a>
+          <a href="#" aria-label="Pinterest" class="footer__social">📌</a>
+          <a href="#" aria-label="Etsy" class="footer__social">🛍️</a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__links">
+        <h4>Policies</h4>
+        <a href="#">Shipping Policy</a>
+        <a href="#">Returns & Exchanges</a>
+        <a href="#">Custom Orders</a>
+        <a href="#">Care Guide</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 MadeByHessa. All rights reserved. Knitted with ❤️</p>
+    </div>
+  </footer>
+
+  <!-- ══════════════ CART DRAWER ══════════════ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h3>Your Cart 🧺</h3>
+      <button class="cart-drawer__close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody">
+      <div class="cart-empty">
+        <span>🧶</span>
+        <p>Your cart is empty</p>
+        <a href="#products" class="btn btn--primary" id="cartShopBtn">Start Shopping</a>
+      </div>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn btn--primary btn--full">Proceed to Checkout</button>
+      <p class="cart-note">Free shipping on orders over 15 KD 🌟</p>
+    </div>
+  </div>
+
+  <!-- ══════════════ PRODUCT MODAL ══════════════ -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="modal" id="productModal">
+    <button class="modal__close" id="modalClose">✕</button>
+    <div class="modal__content" id="modalContent"></div>
+  </div>
+
+  <!-- ══════════════ TOAST ══════════════ -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
